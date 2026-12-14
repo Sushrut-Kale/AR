@@ -1,0 +1,6 @@
+{
+    "name": "MuseAR.Editor",
+    "references": ["MuseAR.Runtime", "UnityEngine.UI", "Unity.TextMeshPro"],
+    "includePlatforms": ["Editor"]
+}
+

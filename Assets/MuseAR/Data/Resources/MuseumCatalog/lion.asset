@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad63d788702952ae9a0457eb372721a0, type: 3}
+  m_Name: lion
+  m_EditorClassIdentifier: 
+  exhibitId: "lion"
+  displayName: "Lion"
+  scientificName: ""
+  category: "Wildlife"
+  description: "Wildlife exhibit in preparation. A reviewed species model and museum card are needed before 3D inspection and scanning are available."
+  modelResource: ""
+  targetName: ""
+  databasePath: ""
+  sourceTitle: ""
+  sourceUrl: ""
+  thumbnail: {fileID: 0}
+  targetCoverage: 0.78
+  minZoom: 0.4
+  maxZoom: 3

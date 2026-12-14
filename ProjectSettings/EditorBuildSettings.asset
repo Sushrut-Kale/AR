@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/MuseAR/Scenes/Museum.unity
+    guid: cc73433d49b150a18199e913574c2dc8
   m_configObjects: {}

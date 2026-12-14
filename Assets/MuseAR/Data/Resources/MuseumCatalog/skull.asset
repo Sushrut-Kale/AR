@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad63d788702952ae9a0457eb372721a0, type: 3}
+  m_Name: skull
+  m_EditorClassIdentifier: 
+  exhibitId: "skull"
+  displayName: "The human skull"
+  scientificName: "Homo sapiens"
+  category: "Human anatomy"
+  description: "The bones of the skull surround the brain and shape the face. Rotate the specimen to compare the face with the rounded braincase."
+  modelResource: "Skull"
+  targetName: "skull"
+  databasePath: "Vuforia/AR_Biology.xml"
+  sourceTitle: "NCI · SEER Training"
+  sourceUrl: "https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html"
+  thumbnail: {fileID: 2800000, guid: ee7d41e27e9d50dea22053d52be2dd9d, type: 3}
+  targetCoverage: 0.78
+  minZoom: 0.4
+  maxZoom: 3
+  question:
+    prompt: "Which structure surrounds the brain?"
+    choices:
+    - "Skull"
+    - "Rib cage"
+    - "Pelvis"
+    answerIndex: 0
+    explanation: "The bones of the skull surround the brain and shape the face. Rotate the specimen to compare the face with the rounded braincase."

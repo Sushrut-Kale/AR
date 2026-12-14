@@ -1,0 +1,6 @@
+{
+    "name": "MuseAR.Runtime",
+    "rootNamespace": "MuseAR",
+    "references": ["Unity.TextMeshPro", "UnityEngine.UI"]
+}
+

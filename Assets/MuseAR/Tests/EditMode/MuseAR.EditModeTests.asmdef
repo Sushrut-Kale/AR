@@ -1,0 +1,7 @@
+{
+    "name": "MuseAR.EditModeTests",
+    "references": ["MuseAR.Editor", "MuseAR.Runtime"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
+

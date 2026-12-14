@@ -20,3 +20,10 @@
 
 # Local Vuforia settings contain the app license key.
 /Assets/Resources/VuforiaConfiguration.asset
+/Assets/VuforiaLicense.cs
+/Assets/VuforiaLicense.cs.meta
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12

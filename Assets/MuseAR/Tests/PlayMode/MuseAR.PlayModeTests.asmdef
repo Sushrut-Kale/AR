@@ -1,0 +1,6 @@
+{
+    "name": "MuseAR.PlayModeTests",
+    "references": ["MuseAR.Runtime", "UnityEngine.UI", "Unity.TextMeshPro"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
+

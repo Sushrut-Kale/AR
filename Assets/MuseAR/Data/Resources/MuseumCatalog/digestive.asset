@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad63d788702952ae9a0457eb372721a0, type: 3}
+  m_Name: digestive
+  m_EditorClassIdentifier: 
+  exhibitId: "digestive"
+  displayName: "The digestive system"
+  scientificName: "Homo sapiens"
+  category: "Human anatomy"
+  description: "The digestive tract carries food through a series of organs. The small intestine absorbs most of the nutrients from digested food."
+  modelResource: "Digestive System_v ray"
+  targetName: "digestive"
+  databasePath: "Vuforia/AR_Biology.xml"
+  sourceTitle: "NIDDK · Digestive system"
+  sourceUrl: "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+  thumbnail: {fileID: 2800000, guid: d6ef15da06465053b7198f148d5bc45b, type: 3}
+  targetCoverage: 0.78
+  minZoom: 0.4
+  maxZoom: 3
+  question:
+    prompt: "Where are most nutrients absorbed?"
+    choices:
+    - "Small intestine"
+    - "Mouth"
+    - "Esophagus"
+    answerIndex: 0
+    explanation: "The digestive tract carries food through a series of organs. The small intestine absorbs most of the nutrients from digested food."

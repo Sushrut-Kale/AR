@@ -1,0 +1,16 @@
+# Repository audit · 15 December 2026
+
+The starting revision is `fbb5a34` on main. The working tree was clean. The only remote points to Sushrut-Kale/AR. No README or project documentation was present. Git LFS holds the local Vuforia tarball. The app license is populated in the ignored local configuration. Its tracked template has empty key fields.
+
+| Area | Finding | Implementation decision |
+| --- | --- | --- |
+| Editor and packages | ProjectVersion specifies 2022.3.25f1. Manifest and lock agree on Vuforia 10.22.5 from a local tarball. TMP 3.0.6, uGUI and Test Framework 1.1.33 are installed. LeanTouch and LeanCommon live under Plugins. | Keep dependencies pinned. |
+| Original scene | SampleScene contains ARCamera, LeanTouch, one disabled directional light and four active observer roots. Twelve drag, scale and rotate components have empty RequiredSelectable references. Prefab overrides include a local X of 46.34 and a nested Y of −216.8. | Preserve the scene as a reference. Create independent pivots, normalization and a single selection owner in MuseAR. |
+| Marker data | Swayamvijay43 has five dragon entries. The scene binds dragon4, dragon7, dragon9 and dragon2. AR_Biology has skull, ribcage, digestive and skeleton. VuforiaMars_Images contains sample targets. Each XML has a nonempty binary DAT companion. Database widths for biology are 6 project units. | Use the four biology markers with their corresponding models. Physical print size needs calibration in the museum. |
+| Models | Scene source GUIDs resolve to Nightmare/Albino, SoulEater/Blue, TerrorBringer/Blue and Usurper/Red. The fantasy pack has four animator controllers, material variants and demonstration scenes. Resources holds four anatomy FBXs totalling about 24 MiB on disk, a material and Vuforia configuration. The FBXs use imported materials. | Load one resource by exhibit key on demand. The four previously unreferenced anatomy models now have a purpose. No asset deletion or species substitution. |
+| Rendering and mobile | Built-in render pipeline, automatic Android graphics APIs. Existing product Swayam Bio, version 0.1, min SDK 30, auto target SDK, ARM64, legacy Input Manager. Build scene list empty. Original APK is 70,211,364 bytes. | Retain SDK floor and architecture. Use portrait and register MuseAR first. |
+| Code | Project scripts consist of vendor migration and bundled interaction/examples. No museum UI, exhibit data layer, passport or separate inspection scene. | Keep vendor sources intact. |
+| Tools | Matching Unity Editor, Android SDK/NDK/OpenJDK and Roslyn present. ADB listed zero devices. Unity batch launch exited 1 before project load because no active editor license was available. | Compile against installed reference assemblies, validate assets offline, provide an editor validation entry point. Physical recognition and rendering remain a device gate. |
+
+API inspection used the installed Vuforia managed XML documentation and bundled DefaultObserverEventHandler source. ObserverFactory accepts a StreamingAssets-relative XML path and registered target name. ObserverBehaviour exposes OnTargetStatusChanged. ImageTargetBehaviour.GetSize returns the target size. The original local and template settings allow one simultaneous target.
+
