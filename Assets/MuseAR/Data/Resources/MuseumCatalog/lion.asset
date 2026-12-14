@@ -13,16 +13,23 @@ MonoBehaviour:
   m_Name: lion
   m_EditorClassIdentifier: 
   exhibitId: "lion"
-  displayName: "Lion"
-  scientificName: ""
+  displayName: "African lion"
+  scientificName: "Panthera leo"
   category: "Wildlife"
-  description: "Wildlife exhibit in preparation. A reviewed species model and museum card are needed before 3D inspection and scanning are available."
+  description: "The social group is a pride. Related females typically stay together."
   modelResource: ""
   targetName: ""
   databasePath: ""
-  sourceTitle: ""
-  sourceUrl: ""
+  sourceTitle: "Taronga Conservation Society"
+  sourceUrl: "https://www.taronga.org.au/wildlife-and-conservation/animals/detail/african-lion"
   thumbnail: {fileID: 0}
   targetCoverage: 0.78
   minZoom: 0.4
   maxZoom: 3
+  galleryId: "wildlife"
+  habitat: "Woodlands, scrub and grasslands with cover."
+  diet: "Carnivore. Prey includes zebra and antelope."
+  dimensions: "About 1–1.5 m tall."
+  conservation: "Vulnerable at the species level."
+  educationalFact: "The social group is a pride. Related females typically stay together."
+  additionalSourceUrl: ""

@@ -20,7 +20,7 @@ MonoBehaviour:
   modelResource: "SkeletonModel"
   targetName: "skeleton"
   databasePath: "Vuforia/AR_Biology.xml"
-  sourceTitle: "NCI · SEER Training"
+  sourceTitle: "NCI Â· SEER Training"
   sourceUrl: "https://training.seer.cancer.gov/anatomy/skeletal/"
   thumbnail: {fileID: 2800000, guid: a2159a5fd9dd53c28140b374d02b6923, type: 3}
   targetCoverage: 0.78
@@ -34,3 +34,11 @@ MonoBehaviour:
     - "Muscles"
     answerIndex: 2
     explanation: "The skeleton supports the body. Muscles pull on bones to produce movement, and bones protect structures such as the brain."
+  galleryId: anatomy
+  hotspots:
+  - id: cranium
+    label: "Skull"
+    description: "The skull protects the brain."
+    position: {x: 0, y: 0.43, z: 0}
+    eye: {x: 0.12, y: 0.52, z: -0.85}
+    frameRadius: 0.16

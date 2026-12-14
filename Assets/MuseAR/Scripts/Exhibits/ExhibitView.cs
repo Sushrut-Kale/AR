@@ -6,6 +6,8 @@ namespace MuseAR
     public sealed class ExhibitView : MonoBehaviour
     {
         public ExhibitData Data { get; private set; }
+        public SpecimenPresentation Presentation { get; private set; }
+        public Bounds LocalBounds { get; private set; }
         Vector3 restPosition;
         float yaw, pitch, zoom;
         Vector3 pan;
@@ -18,6 +20,8 @@ namespace MuseAR
             var pivot = new GameObject("ModelPivot").AddComponent<ExhibitView>();
             pivot.transform.SetParent(anchor.transform, false);
             var model = Instantiate(prefab, pivot.transform, false);
+            pivot.Presentation = pivot.gameObject.AddComponent<SpecimenPresentation>();
+            pivot.Presentation.Initialize(model, data);
             model.transform.localPosition = Vector3.zero;
             model.transform.localRotation = Quaternion.Euler(data.initialRotation) * model.transform.localRotation;
 
@@ -41,6 +45,7 @@ namespace MuseAR
             model.transform.localPosition = -bounds.center / extent;
             var collider = pivot.gameObject.AddComponent<BoxCollider>();
             collider.size = Vector3.Max(bounds.size / extent, Vector3.one * .035f);
+            pivot.LocalBounds = new Bounds(Vector3.zero, collider.size);
             pivot.Data = data;
             pivot.restPosition = Vector3.up * (bounds.extents.y / extent) + data.initialOffset;
             anchor.transform.SetParent(parent, false);

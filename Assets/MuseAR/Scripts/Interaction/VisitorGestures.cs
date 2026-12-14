@@ -15,6 +15,9 @@ namespace MuseAR
         bool captured, consumed, mouseHeld;
         int previousCount;
         Vector2 lastMouse;
+        Vector2 angularVelocity;
+        public bool Inertia { get; set; }
+        public void StopRotation() => angularVelocity = Vector2.zero;
 
         bool OverUI(Vector2 point)
         {
@@ -29,6 +32,7 @@ namespace MuseAR
         void Begin(Vector2 point)
         {
             captured = false;
+            StopRotation();
             if (OverUI(point) || !ViewingCamera) { consumed = true; return; }
             var ray = ViewingCamera.ScreenPointToRay(point);
             if (!Physics.Raycast(ray, out var hit)) return;
@@ -56,6 +60,7 @@ namespace MuseAR
                     if (touch.phase == TouchPhase.Began && OverUI(touch.position)) consumed = true;
                 }
                 if (count > 2) consumed = true;
+                if (count != 1 || first.phase == TouchPhase.Stationary) StopRotation();
                 if (captured && !consumed && Selected && Selected.isActiveAndEnabled && count == previousCount)
                 {
                     if (count == 1 && first.phase == TouchPhase.Moved)
@@ -73,6 +78,11 @@ namespace MuseAR
                 return;
             }
             if (previousCount > 0) { previousCount = 0; captured = false; return; }
+            if (Inertia && !Input.GetMouseButton(0) && Selected && Selected.isActiveAndEnabled && angularVelocity.sqrMagnitude > .5f)
+            {
+                Selected.Rotate(angularVelocity * Time.unscaledDeltaTime);
+                angularVelocity *= Mathf.Exp(-6f * Time.unscaledDeltaTime);
+            }
             if (!Input.mousePresent) return;
             Vector2 mouse = Input.mousePosition;
             if (Input.GetMouseButtonDown(0))
@@ -94,13 +104,19 @@ namespace MuseAR
                 Selected.Zoom(Mathf.Pow(1.15f, wheel));
         }
 
-        void Drag(Vector2 delta) => Selected.Rotate(new Vector2(-delta.x, delta.y) * (240f / Screen.height));
+        void Drag(Vector2 delta)
+        {
+            var degrees = new Vector2(-delta.x, delta.y) * (240f / Screen.height);
+            Selected.Rotate(degrees);
+            angularVelocity = Vector2.ClampMagnitude(degrees / Mathf.Max(.001f, Time.unscaledDeltaTime), 280);
+        }
         public void Cancel()
         {
             captured = false;
             mouseHeld = false;
             consumed = true;
             Selected = null;
+            StopRotation();
         }
     }
 }

@@ -13,16 +13,23 @@ MonoBehaviour:
   m_Name: tiger
   m_EditorClassIdentifier: 
   exhibitId: "tiger"
-  displayName: "Tiger"
-  scientificName: ""
+  displayName: "Bengal tiger"
+  scientificName: "Panthera tigris tigris"
   category: "Wildlife"
-  description: "Wildlife exhibit in preparation. A reviewed species model and museum card are needed before 3D inspection and scanning are available."
+  description: "Stripes break up the body outline in grass and shadow."
   modelResource: ""
   targetName: ""
   databasePath: ""
-  sourceTitle: ""
-  sourceUrl: ""
+  sourceTitle: "United Parks animal guide"
+  sourceUrl: "https://seaworld.org/animals/facts/mammals/bengal-tiger/"
   thumbnail: {fileID: 0}
   targetCoverage: 0.78
   minZoom: 0.4
   maxZoom: 3
+  galleryId: "wildlife"
+  habitat: "Tropical forests, tall grasslands and marshes."
+  diet: "Carnivore. Deer and wild pigs are among its prey."
+  dimensions: "Males can reach 3 m in length."
+  conservation: "Endangered at the tiger species level."
+  educationalFact: "Stripes break up the body outline in grass and shadow."
+  additionalSourceUrl: ""

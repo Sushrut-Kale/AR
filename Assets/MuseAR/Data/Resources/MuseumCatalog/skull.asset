@@ -20,7 +20,7 @@ MonoBehaviour:
   modelResource: "Skull"
   targetName: "skull"
   databasePath: "Vuforia/AR_Biology.xml"
-  sourceTitle: "NCI · SEER Training"
+  sourceTitle: "NCI Â· SEER Training"
   sourceUrl: "https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html"
   thumbnail: {fileID: 2800000, guid: ee7d41e27e9d50dea22053d52be2dd9d, type: 3}
   targetCoverage: 0.78
@@ -34,3 +34,17 @@ MonoBehaviour:
     - "Pelvis"
     answerIndex: 0
     explanation: "The bones of the skull surround the brain and shape the face. Rotate the specimen to compare the face with the rounded braincase."
+  galleryId: anatomy
+  hotspots:
+  - id: braincase
+    label: "Braincase"
+    description: "The cranium encloses the brain."
+    position: {x: 0, y: 0.22, z: -0.12}
+    eye: {x: 0.12, y: 0.31, z: -0.97}
+    frameRadius: 0.16
+  - id: jaw
+    label: "Lower jaw"
+    description: "The mandible forms the lower jaw."
+    position: {x: 0, y: -0.24, z: -0.18}
+    eye: {x: 0.12, y: -0.15, z: -1.03}
+    frameRadius: 0.16

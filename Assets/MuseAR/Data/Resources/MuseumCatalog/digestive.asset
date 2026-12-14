@@ -20,7 +20,7 @@ MonoBehaviour:
   modelResource: "Digestive System_v ray"
   targetName: "digestive"
   databasePath: "Vuforia/AR_Biology.xml"
-  sourceTitle: "NIDDK · Digestive system"
+  sourceTitle: "NIDDK Â· Digestive system"
   sourceUrl: "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
   thumbnail: {fileID: 2800000, guid: d6ef15da06465053b7198f148d5bc45b, type: 3}
   targetCoverage: 0.78
@@ -34,3 +34,11 @@ MonoBehaviour:
     - "Esophagus"
     answerIndex: 0
     explanation: "The digestive tract carries food through a series of organs. The small intestine absorbs most of the nutrients from digested food."
+  galleryId: anatomy
+  hotspots:
+  - id: intestinal-region
+    label: "Intestinal region"
+    description: "The small intestine absorbs most nutrients from digested food."
+    position: {x: 0, y: -0.21, z: 0}
+    eye: {x: 0.12, y: -0.12, z: -0.85}
+    frameRadius: 0.16

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad63d788702952ae9a0457eb372721a0, type: 3}
+  m_Name: giraffe
+  m_EditorClassIdentifier: 
+  exhibitId: "giraffe"
+  displayName: "Reticulated giraffe"
+  scientificName: "Giraffa reticulata"
+  category: "Wildlife"
+  description: "Pale lines form a net around the brown patches on its coat."
+  modelResource: ""
+  targetName: ""
+  databasePath: ""
+  sourceTitle: "Giraffe Conservation Foundation"
+  sourceUrl: "https://giraffeconservation.org/giraffe-species/reticulated-giraffe/"
+  thumbnail: {fileID: 0}
+  targetCoverage: 0.78
+  minZoom: 0.4
+  maxZoom: 3
+  galleryId: "wildlife"
+  habitat: "Open savanna and lightly wooded landscapes in East Africa."
+  diet: "Browses on leaves and shoots, including acacia."
+  dimensions: "About 4.3–5.8 m tall."
+  conservation: "Endangered. Much of the Kenyan population lives outside government protected areas."
+  educationalFact: "Pale lines form a net around the brown patches on its coat."
+  additionalSourceUrl: "https://www.sfzoo.org/animals-exhibits/a-to-z/reticulated-giraffe/"

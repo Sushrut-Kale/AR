@@ -20,7 +20,7 @@ MonoBehaviour:
   modelResource: "RibcageFBX"
   targetName: "ribcage"
   databasePath: "Vuforia/AR_Biology.xml"
-  sourceTitle: "NCI · SEER Training"
+  sourceTitle: "NCI Â· SEER Training"
   sourceUrl: "https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html"
   thumbnail: {fileID: 2800000, guid: e3d44af009265f458d14c787991c25de, type: 3}
   targetCoverage: 0.78
@@ -34,3 +34,11 @@ MonoBehaviour:
     - "Stomach and intestines"
     answerIndex: 1
     explanation: "The ribs, breastbone and thoracic vertebrae form the thoracic cage. This framework helps protect the heart and lungs."
+  galleryId: anatomy
+  hotspots:
+  - id: ribs
+    label: "Rib cage"
+    description: "The ribs help shield the heart and lungs."
+    position: {x: 0.18, y: 0, z: -0.1}
+    eye: {x: 0.3, y: 0.09, z: -0.95}
+    frameRadius: 0.16

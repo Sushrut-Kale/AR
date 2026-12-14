@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad63d788702952ae9a0457eb372721a0, type: 3}
+  m_Name: rhinoceros
+  m_EditorClassIdentifier: 
+  exhibitId: "rhinoceros"
+  displayName: "Greater one-horned rhinoceros"
+  scientificName: "Rhinoceros unicornis"
+  category: "Wildlife"
+  description: "Deep folds give the hide its plated appearance."
+  modelResource: ""
+  targetName: ""
+  databasePath: ""
+  sourceTitle: "IUCN SSC Asian Rhino Specialist Group"
+  sourceUrl: "https://asianrhinos.group/rhinos/greater-one-horned/"
+  thumbnail: {fileID: 0}
+  targetCoverage: 0.78
+  minZoom: 0.4
+  maxZoom: 3
+  galleryId: "wildlife"
+  habitat: "Floodplain grasslands and wetlands of India and Nepal."
+  diet: "Grazes on grasses and aquatic vegetation."
+  dimensions: "About 1.75–2 m at the shoulder."
+  conservation: "Vulnerable. Protecting floodplain habitat supports recovery."
+  educationalFact: "Deep folds give the hide its plated appearance."
+  additionalSourceUrl: "https://rhinos.org/about-rhinos/rhino-species/greater-one-horned-rhino/"

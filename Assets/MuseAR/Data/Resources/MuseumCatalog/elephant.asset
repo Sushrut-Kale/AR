@@ -13,16 +13,23 @@ MonoBehaviour:
   m_Name: elephant
   m_EditorClassIdentifier: 
   exhibitId: "elephant"
-  displayName: "Elephant"
-  scientificName: ""
+  displayName: "Indian elephant"
+  scientificName: "Elephas maximus indicus"
   category: "Wildlife"
-  description: "Wildlife exhibit in preparation. A reviewed species model and museum card are needed before 3D inspection and scanning are available."
+  description: "Seeds carried in dung can germinate far from the parent plant."
   modelResource: ""
   targetName: ""
   databasePath: ""
-  sourceTitle: ""
-  sourceUrl: ""
+  sourceTitle: "WWF Indian elephant"
+  sourceUrl: "https://www.worldwildlife.org/species/indian-elephant"
   thumbnail: {fileID: 0}
   targetCoverage: 0.78
   minZoom: 0.4
   maxZoom: 3
+  galleryId: "wildlife"
+  habitat: "Forested landscapes with access to fresh water."
+  diet: "Grasses, leaves, roots and bark."
+  dimensions: "About 1.8–3.4 m tall."
+  conservation: "Endangered. Habitat fragmentation restricts travel between feeding areas."
+  educationalFact: "Seeds carried in dung can germinate far from the parent plant."
+  additionalSourceUrl: ""
