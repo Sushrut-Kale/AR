@@ -1,0 +1,22 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+/QCAR/
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Local Vuforia settings contain the app license key.
+/Assets/Resources/VuforiaConfiguration.asset

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="dragon11" size="6.000000 8.992974" />
+    <ImageTarget name="dragon9" size="6.000000 7.500000" />
+    <ImageTarget name="dragon7" size="6.000000 3.369231" />
+    <ImageTarget name="dragon4" size="6.000000 4.341600" />
+    <ImageTarget name="dragon2" size="6.000000 3.375000" />
+  </Tracking>
+</QCARConfig>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="digestive" size="6.000000 5.524887" />
+    <ImageTarget name="skeleton" size="6.000000 8.584856" />
+    <ImageTarget name="ribcage" size="6.000000 7.984000" />
+    <ImageTarget name="skull" size="6.000000 7.473418" />
+  </Tracking>
+</QCARConfig>
