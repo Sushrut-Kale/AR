@@ -60,7 +60,8 @@ namespace MuseAR
 
         void StartCamera()
         {
-            if (string.IsNullOrWhiteSpace(VuforiaConfiguration.Instance.Vuforia.LicenseKey))
+            var config = VuforiaConfiguration.Instance;
+            if (!config || string.IsNullOrWhiteSpace(config.Vuforia.LicenseKey))
             {
                 Message?.Invoke("Scanner setup needs a Vuforia app license. The collection is available offline.");
                 return;
@@ -69,12 +70,13 @@ namespace MuseAR
             {
                 var root = new GameObject("ARCamera");
                 root.SetActive(false);
+                root.tag = "MainCamera";
                 root.transform.SetParent(transform, false);
                 Camera = root.AddComponent<Camera>();
                 Camera.nearClipPlane = .01f;
                 Camera.farClipPlane = 2000;
                 Camera.clearFlags = CameraClearFlags.SolidColor;
-                Camera.backgroundColor = MuseumLayout.Forest;
+                Camera.backgroundColor = Color.black;
                 Camera.depth = 1;
                 engine = root.AddComponent<VuforiaBehaviour>();
             }
@@ -115,7 +117,7 @@ namespace MuseAR
 
         void RegisterTargets()
         {
-            if (!Active || ready) return;
+            if (!Active || ready || engine.ObserverFactory == null) return;
             ready = true;
             foreach (var exhibit in catalog)
             {
@@ -183,6 +185,7 @@ namespace MuseAR
             app.OnVuforiaError -= EngineError;
             foreach (var pair in entries)
             {
+                if (!pair.Key) continue;
                 pair.Key.OnTargetStatusChanged -= StatusChanged;
                 pair.Key.gameObject.SetActive(false);
                 Destroy(pair.Key.gameObject);
