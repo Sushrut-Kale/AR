@@ -99,7 +99,8 @@ namespace MuseAR
                 if (sampleTime >= 1f)
                 {
                     float memory = UnityEngine.Profiling.Profiler.GetTotalAllocatedMemoryLong() / 1048576f;
-                    diagnostics.text = $"{sampleFrames / sampleTime:F0} fps  •  {1000 * sampleTime / sampleFrames:F1} ms  •  {memory:F0} MiB  •  {scanner.ActiveCount} tracked";
+                    int visible = studioModel ? 1 : scanner.ActiveCount;
+                    diagnostics.text = $"{sampleFrames / sampleTime:F0} fps  •  {1000 * sampleTime / sampleFrames:F1} ms  •  {memory:F0} MiB  •  {visible} visible";
                     sampleTime = 0;
                     sampleFrames = 0;
                 }
@@ -129,6 +130,7 @@ namespace MuseAR
         void Home()
         {
             LeaveViewer();
+            resetRequested = false;
             page = Page.Home;
             ui.Open();
             ui.Label(ui.Body, "MuseAR", 42, true);
