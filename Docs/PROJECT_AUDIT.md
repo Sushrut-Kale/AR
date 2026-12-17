@@ -14,3 +14,19 @@ The starting revision is `fbb5a34` on main. The working tree was clean. The only
 
 API inspection used the installed Vuforia managed XML documentation and bundled DefaultObserverEventHandler source. ObserverFactory accepts a StreamingAssets-relative XML path and registered target name. ObserverBehaviour exposes OnTargetStatusChanged. ImageTargetBehaviour.GetSize returns the target size. The original local and template settings allow one simultaneous target.
 
+## Section 1 review · 18 December 2026
+
+The review started at `ca8f638` with a clean working tree. Commit `432f8f3` added guards for a missing Vuforia configuration, an unavailable observer factory and destroyed observers during shutdown. It also tagged the AR camera MainCamera and set its startup background to black.
+
+| Component | Current implementation and findings |
+| --- | --- |
+| Tracking and bindings | MuseumScanner registers catalog entries through Vuforia's observer factory. The skull, rib cage, skeleton and digestive exhibits each resolve to an existing model and an AR_Biology XML/DAT binding. The scanner waits 350 ms before hiding a lost target and retains its view for a further eight seconds. |
+| Gestures and 3D inspection | VisitorGestures raycasts the selected model, blocks gestures that begin over UI and honors selection lock. ExhibitView applies rotation, pan, zoom and reset to the child pivot. The existing Inspect action closes the scanner and creates a separate gallery instance. |
+| Gallery and wildlife expansion | Four gallery assets and five wildlife profiles exist. All five wildlife profiles have empty model and marker fields. The collection still groups by the exhibit category string. MuseumApp has no call that loads the gallery assets or opens InspectionStudio. Hotspot positions, camera focus, layers, clip controls and gallery availability therefore still need visitor-facing integration. |
+| Navigation and persistence | Home links to the scanner, collection, passport and settings. Exhibit info links to supported 3D models and quizzes. Successful recognition writes a discovery keyed by exhibit ID. A correct quiz answer writes a separate key. Both persist in PlayerPrefs and are covered by the visitor-progress reset. |
+| Editor and Android | Setup, validation, exhibit creation and development-build commands are present. Museum.unity is first in the build settings. The Android configuration specifies MuseAR 1.0.0, com.musear.explorer, portrait, ARM64 and a minimum API of 30. |
+
+Before cleaning the generated cache, the installed Roslyn compiler successfully compiled the Android runtime, editor runtime, editor tools and both Unity test assemblies. After cleanup, `python Tools/validate_project.py` passed on nine exhibit records, four marker bindings, serialized references, metadata and key exclusions. The Unity Editor startup attempt exited with code 1 before loading the project because its editor license was inactive. ADB listed no devices. Test Runner results, a new APK and physical tracking measurements are still pending.
+
+The cleanup moved the generated Library, Logs, Temp, five root C# project files and the solution outside the repository. A licensed Unity import will rebuild the cache and regenerate IDE files. The standalone reference-compile tool needs the Bee compiler responses from a populated Library folder.
+
